@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Sebastian</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background: linear-gradient(135deg,#4e73df,#1cc88a);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    font-weight:300;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:white;
+    color:#4e73df;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#2e59d9;
+    color:white;
+}
+
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:40px;
+    font-size:30px;
+}
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    font-size:18px;
+    font-weight:700;
+    margin:10px 0;
+    color:#1cc88a;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Toko Online Sebastian</h1>
+    <p>Produk Berkualitas • Harga Terjangkau • Pengiriman Cepat</p>
+    <a href="#produk" class="btn">Lihat Produk</a>
+</header>
+
+<section class="section" id="produk">
+    <h2>Produk Kami</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Produk 1">
+            <h3>Mie Balap</h3>
+            <p class="price">Rp 17.000</p>
+            <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Produk 2">
+            <h3>Esteh Balap</h3>
+            <p class="price">Rp 35.000</p>
+            <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250" alt="Produk 3">
+            <h3>Baju Punker</h3>
+            <p class="price">Rp 90.000</p>
+            <a href="#" class="btn">Beli Sekarang</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background:#e9ecef;">
+    <h2>Kontak Kami</h2>
+    <p>WhatsApp: 088989529788</p>
+    <p>Email: tokosebastian@email.com</p>
+</section>
+
+<footer>
+    © 2026 Toko Sebastian | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
